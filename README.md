@@ -39,6 +39,7 @@ I build end-to-end ML and data analysis projects in **Python** and **R**, from t
 - **[gan-mnist-digit-generation](https://github.com/obutt123/gan-mnist-digit-generation)** — GAN for MNIST handwritten digit generation.
 
 ### NLP & Text Mining
+- **[automated-essay-scoring](https://github.com/obutt123/automated-essay-scoring)** — Comparing classical ML (Random Forest, Ridge), BiLSTM with attention, and DistilBERT for essay scoring. Best: Random Forest with QWK 0.717, MAE 0.434.
 - **[gutenberg-text-pipeline](https://github.com/obutt123/gutenberg-text-pipeline)** — Project Gutenberg scraper + tokenizer/lemmatizer + vocabulary statistics.
 - **[topic-modeling-20newsgroups](https://github.com/obutt123/topic-modeling-20newsgroups)** — LSA, PLSA (NMF-KL), and LDA topic models on 20 Newsgroups.
 - **[hmm-algorithms](https://github.com/obutt123/hmm-algorithms)** — Forward–Backward, Viterbi, and Baum–Welch in NumPy.
